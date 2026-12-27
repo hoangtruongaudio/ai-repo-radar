@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chuyên gia Repo AI Radar"
+  short_description: "Giải thích repo làm gì, làm được gì và quy trình A–Z có dẫn chứng"
+  brand_color: "#F34D64"
