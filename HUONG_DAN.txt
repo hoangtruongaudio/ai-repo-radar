@@ -1,9 +1,7 @@
-AI REPO RADAR V3.1.1 — SỬA BỘ LỌC TỰ ĐỘNG
-
-1. Sao lưu index.html hiện tại.
-2. Thay nội dung index.html của GitHub repo hoangtruongaudio/ai-repo-radar bằng file index.html này.
-3. Commit changes vào main; kiểm tra GitHub Actions pages build and deployment thành công.
-4. Mở website, Ctrl+F5. Chọn Học tập & giáo dục -> Quản lý kiến thức, kết quả sẽ tự làm mới.
-5. Không cần thay worker.js, GROQ_API_KEY, RADAR_ACCESS_TOKEN.
-
-LƯU Ý: Lọc theo ngành hoặc nhóm dùng từ khóa bao quát, còn chọn nhu cầu cụ thể dùng từ khóa chuyên sâu; số sao là tổng sao chứ không phải xu hướng tuần. API GitHub có thể giới hạn tốc độ tìm kiếm.
+AI REPO RADAR V3.4 - SKILL INTEGRATION
+1. Tai len GitHub repo: thay index.html o root.
+2. Giữ nguyen thu muc skill/repo-capability-workflow-analyst/ (da co trong repo).
+3. Sau khi GitHub Actions thanh cong, tai lai website.
+4. Mo repo, bam Phan tich lai bang AI; bao cao cu V3.3 duoc giu trong browser de rollback nhung se khong hien trong V3.4.
+5. Worker/Secrets KHONG thay doi. Neu cai dat skill bi thieu tren Pages, website dung quy tac du phong.
+6. Chu y: Phan tich API Groq chua duoc kiem thu voi secret cua ban.
