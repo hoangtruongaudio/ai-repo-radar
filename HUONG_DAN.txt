@@ -1,7 +1,39 @@
-AI REPO RADAR V3.4 - SKILL INTEGRATION
-1. Tai len GitHub repo: thay index.html o root.
-2. Giữ nguyen thu muc skill/repo-capability-workflow-analyst/ (da co trong repo).
-3. Sau khi GitHub Actions thanh cong, tai lai website.
-4. Mo repo, bam Phan tich lai bang AI; bao cao cu V3.3 duoc giu trong browser de rollback nhung se khong hien trong V3.4.
-5. Worker/Secrets KHONG thay doi. Neu cai dat skill bi thieu tren Pages, website dung quy tac du phong.
-6. Chu y: Phan tich API Groq chua duoc kiem thu voi secret cua ban.
+AI REPO RADAR V3.5 - GIAI THICH REPO + GITHUB TRENDING TUAN/THANG
+
+1. CAP NHAT WEBSITE
+- Giai nen ZIP va thay index.html o GitHub repo hoangtruongaudio/ai-repo-radar (main).
+- Giu nguyen thu muc skill/repo-capability-workflow-analyst/ da co.
+- Commit thay doi; kiem tra GitHub Actions va Ctrl+Shift+R de tai lai web.
+- Khong can thay Groq Worker hay API key hien tai.
+
+2. BAT BANG GITHUB TRENDING TUAN / THANG
+Trinh duyet khong duoc phep doc HTML trang github.com/trending truc tiep vi CORS.
+Vi vay ta tao mot Cloudflare Worker PHU, khong ghi de Worker GroqCloud da sua.
+- Cloudflare Dashboard > Workers & Pages > Create Worker > dat ten, vi du radar-trending.
+- Edit Code: thay noi dung bang file trending-worker.js co trong ZIP; Save > Deploy.
+- Mo AI REPO RADAR > Cai dat & Mau sac > Nguon bang Trending tuan/thang.
+- Dan URL worker: https://radar-trending.<ten-tai-khoan>.workers.dev (KHONG kem /trending).
+- Bam Luu nguon Trending. Tro ve Xep hang Repo, chon Tuan nay hoac Thang nay.
+- Khong can tao API Token/AI key cho Worker phu. Worker chi doc trang GitHub Trending cong khai.
+- Worker phu chi cho phep website hoangtruongaudio.github.io goi tu browser.
+
+3. HAI LOAI THONG KE KHAC NHAU
+- Github Trending WEEKLY/MONTHLY: so sao moi trong ky do Github Trending hien thi,
+  danh sach do GitHub chon, KHONG phai tat ca repository toan GitHub.
+- Tang sao 7/30 ngay da do: can co hai moc snapshot cach 7/30 ngay; chi do
+  cac repo tung duoc ban mo/luu tren trinh duyet.
+- Neu chua co du lieu, he thong hien trang thai thieu du lieu, KHONG gia sao.
+
+4. BAO CAO AI DE HIEU
+- Chon repo > Phan tich AI; doc 'Bat dau de nhat', 'Cong cu lam duoc gi',
+  'Quy trinh tu A den Z', 'Vi du', 'Cai dat', 'Yeu cau may', 'Giay phep'.
+- AI doc README va thu doc package.json, LICENSE neu co. GitHub API co han muc.
+- Du lieu chi la phan tich tai lieu; chua cai thu repo tren Windows cua ban.
+- Bao cao cu duoc cache se khong bi nham voi phien ban Skill V3.5.
+
+5. HAN CHE / KIEM THU
+- GitHub Trending la trang HTML cong khai, KHONG phai API chinh thuc. Neu GitHub
+  thay giao dien, captcha, chan Cloudflare, Worker se bao loi va hien link goc.
+- Test thanh cong: node --check index-inline.js, node --check trending-worker.js;
+  unit test parser weekly, mock Worker endpoint, UI desktop + mobile trong Chromium.
+- CHUA kiem thu ket noi live GroqCloud/Cloudflare tai khoan cua ban.
