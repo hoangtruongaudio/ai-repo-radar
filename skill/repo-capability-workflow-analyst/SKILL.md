@@ -79,3 +79,11 @@ Luôn dùng thứ tự sau; chi tiết mẫu tại `references/report-template.m
 - Có ít nhất một workflow cụ thể có thể làm theo, hoặc tuyên bố rõ chưa có hướng dẫn đáng tin?
 - Không khẳng định "hoàn toàn miễn phí", "không cần GPU", "chạy tốt máy X" nếu chưa chứng minh.
 - Mỗi khẳng định quan trọng có dẫn chứng, suy luận hoặc nhãn chưa biết.
+
+
+## V3.7 – Đọc toàn bộ README trước khi kết luận
+- Trước khi phân tích, tải và duyệt toàn bộ README theo thứ tự; nếu tài liệu dài phải chia phần, tạo ghi chú có dẫn chứng mỗi phần rồi mới tổng hợp.
+- Ghi rõ phạm vi README thực sự đã đọc và vùng nào bị cắt do giới hạn; không nói “đã đọc toàn bộ” nếu chưa đủ.
+- Tránh suy diễn từ một phần đầu README; ưu tiên cài đặt, quy trình, ví dụ, điều kiện chạy và giới hạn rải rác ở mọi mục.
+- Dịch README riêng biệt với phân tích: bản dịch giữ nguyên lệnh, đường dẫn, code, link; không chèn lời giải thích tự phát.
+- Không biến mô tả tác giả hoặc ghi chú tóm tắt thành bằng chứng đã chạy thử.
