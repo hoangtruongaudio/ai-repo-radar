@@ -156,7 +156,10 @@ body.repo-drawer-open{overflow:hidden}
 .repo-flow-arrow{font-size:20px;line-height:1;color:#edb46d}
 @media(max-width:600px){.repo-flow-step{padding:10px}.repo-collapsible{padding:9px}.report-block{padding:10px}}
 
-.radar-translation-box{background:linear-gradient(130deg,#171d26,#18151e);border:1px solid var(--line);padding:16px;border-radius:14px;margin:15px 0}.radar-translation-box h3{margin:0;font-size:16px}.radar-translated-readme{max-height:680px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-size:13px;color:var(--text);padding:15px;background:#0c121b;border:1px solid var(--line);border-radius:11px}.radar-translated-readme.hidden{display:none}
+.radar-translation-box{background:linear-gradient(130deg,#171d26,#18151e);border:1px solid var(--line);padding:16px;border-radius:14px;margin:15px 0}.radar-translation-box h3{margin:0;font-size:16px}.radar-translated-readme{max-height:680px;overflow:auto;overflow-wrap:anywhere;line-height:1.75;font-size:14px;color:var(--text);padding:clamp(14px,3vw,25px);background:#0c121b;border:1px solid var(--line);border-radius:11px}.radar-translated-readme.hidden{display:none}
+.radar-translated-readme h1,.radar-translated-readme h2,.radar-translated-readme h3,.radar-translated-readme h4,.radar-translated-readme h5{line-height:1.4;color:#f4f5fc;letter-spacing:normal;margin:1.25em 0 .55em;overflow-wrap:anywhere}.radar-translated-readme h1{font-size:24px;border-bottom:1px solid #313d55;padding-bottom:9px}.radar-translated-readme h2{font-size:20px;border-bottom:1px solid #293447;padding-bottom:6px}.radar-translated-readme h3{font-size:17px}.radar-translated-readme h4{font-size:15px}.radar-translated-readme p{margin:0 0 1em;line-height:1.8}.radar-translated-readme ul,.radar-translated-readme ol{margin:0 0 1.1em;padding-left:26px}.radar-translated-readme li{margin:5px 0;line-height:1.65}.radar-translated-readme a{color:#9cbdff;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.radar-translated-readme img{max-width:100%;height:auto;object-fit:contain;border-radius:7px;vertical-align:middle}.radar-translated-readme .radar-md-image{text-align:center;margin:16px 0}.radar-translated-readme .radar-md-image img{max-height:340px}.radar-translated-readme .radar-md-image small{display:block;color:var(--muted);font-size:11px}.radar-translated-readme .radar-md-inline-code{background:#242c39;border:1px solid #354154;padding:2px 5px;border-radius:5px;color:#d6e7ff;font:12px/1.6 Consolas,monospace;white-space:break-spaces}.radar-translated-readme .radar-md-code{background:#111924;border:1px solid #303d51;border-radius:11px;margin:12px 0 18px;overflow:hidden}.radar-translated-readme .radar-md-code-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 10px;border-bottom:1px solid #303d51;color:var(--muted);font-size:11px}.radar-translated-readme .radar-md-copy{border:1px solid #46536a;background:#202d40;color:#eff6ff;border-radius:7px;padding:4px 9px;font-size:11px;cursor:pointer}.radar-translated-readme pre{margin:0;padding:13px 15px;overflow:auto;white-space:pre;tab-size:2;color:#c8f1da;line-height:1.6;font:12px/1.6 Consolas,monospace}.radar-translated-readme .radar-md-table-wrap{overflow-x:auto;margin:14px 0 20px;border:1px solid #344057;border-radius:10px}.radar-translated-readme table{border-collapse:collapse;width:100%;min-width:390px;font-size:12px}.radar-translated-readme th,.radar-translated-readme td{border:1px solid #2d3950;padding:9px 11px;text-align:left;vertical-align:top}.radar-translated-readme th{background:#202c40;color:#f5f7ff}.radar-translated-readme blockquote{border-left:3px solid var(--accent);padding:8px 14px;color:#b5c6dc;background:#161c29;margin:12px 0}.radar-translated-readme hr{border:0;border-top:1px solid #334057;margin:24px 0}.radar-translated-readme .radar-md-badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:12px 0}.radar-translated-readme .radar-md-badges img{max-height:27px;max-width:180px}.radar-translated-readme .radar-md-placeholder{font-size:12px;color:var(--muted)}
+@media(max-width:600px){.radar-translated-readme{max-height:75dvh;padding:14px;font-size:13px}.radar-translated-readme h1{font-size:21px}.radar-translated-readme h2{font-size:18px}.radar-translated-readme pre{font-size:11px}}
+
 </style><style>
 .trend-board{margin-bottom:18px;border:1px solid #3c4054;border-radius:15px;padding:16px;background:linear-gradient(145deg,#171c2b,#12151f)}
 .trend-board-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}.trend-board-head h2{margin:0;font-size:18px}.trend-board-head p{color:var(--muted);font-size:12px;margin:5px 0 0;max-width:720px}
@@ -199,7 +202,7 @@ body.repo-drawer-open{overflow:hidden}
 <div id="workerDiagnostics" class="notice" style="display:none;white-space:pre-wrap" aria-live="polite"></div>
 <div class="notice">🔒 Kết nối Worker, mã truy cập riêng và tên model sẽ <b>tự khôi phục khi mở lại website trên cùng thiết bị</b>. Bạn chỉ cần bấm Lưu một lần trên mỗi máy/iPhone (miễn là không xóa dữ liệu website). Mã truy cập lưu trong localStorage: người có quyền truy cập thiết bị hoặc mã độc chạy cùng website có thể đọc được. Không dùng trên máy lạ. <b>Không dán Groq API key vào đây.</b> Đây là công cụ cá nhân, không phải hệ thống đăng nhập nhiều người.</div>
 </div><div class="two"><div class="panel"><h2>Bảng màu Cyber tùy chỉnh</h2><p class="sub" style="margin:8px 0 17px">Thử màu trực tiếp; cập nhật toàn bộ giao diện, biểu đồ và trung tâm 3D.</p><div class="colorarea"><button class="swatch" style="background:#f34d64" data-color="#f34d64" title="Đỏ Cyber"></button><button class="swatch" style="background:#54a7ff" data-color="#54a7ff" title="Xanh điện tử"></button><button class="swatch" style="background:#a685ff" data-color="#a685ff" title="Tím AI"></button><button class="swatch" style="background:#32d8bb" data-color="#32d8bb" title="Xanh ngọc"></button><button class="swatch" style="background:#ffb86e" data-color="#ffb86e" title="Cam"></button><input type="color" class="colorinput" id="customColor" value="#f34d64" aria-label="Chọn màu khác"><span id="hexValue" class="mini">#F34D64</span></div><div style="margin-top:22px"><button class="btn" id="resetColor">Khôi phục mặc định</button></div></div><div class="panel"><h2>Thông tin & riêng tư</h2><div class="tablemini" style="margin-top:15px"><span>Backend AI</span><b>Cloudflare Worker (tùy chọn)</b><span>Dữ liệu API</span><b>GitHub công khai</b><span>Danh sách theo dõi</span><b>localStorage</b><span>Phân tích nâng cao</span><b>Quy tắc README + GroqCloud Online tùy chọn</b><span>AI offline</span><b>Không sử dụng</b><span>Hỗ trợ điện thoại</span><b>Responsive</b></div><div class="notice" style="margin-top:20px">Khi xóa dữ liệu trình duyệt hoặc đổi thiết bị, danh sách theo dõi có thể mất. Hãy xuất JSON để sao lưu.</div></div></div></section>
-<footer class="footer">AI REPO RADAR V3.7 • Dữ liệu trực tiếp: GitHub REST API • Biểu đồ: tổng sao từ tập kết quả • Không có dữ liệu giả lập trong bảng xếp hạng.</footer></main></div><div id="toast" class="toast hidden" role="status"></div>
+<footer class="footer">AI REPO RADAR V3.7.1 • Dữ liệu trực tiếp: GitHub REST API • Biểu đồ: tổng sao từ tập kết quả • Không có dữ liệu giả lập trong bảng xếp hạng.</footer></main></div><div id="toast" class="toast hidden" role="status"></div>
 
 <div class="repo-drawer-layer" id="repoDrawerLayer" aria-hidden="true">
  <div class="repo-drawer-shade" id="repoDrawerShade"></div>
@@ -756,8 +759,8 @@ window.inspectRepo=async function(full){
    <div class="panelhead"><h2>▤ Tài liệu README gốc</h2><span class="tag">Tiếng Anh / ngôn ngữ gốc</span></div>
    <p class="sub">Đây là tài liệu kỹ thuật nguyên bản, không phải nội dung tiếng Việt. Bạn không cần đọc phần này để hiểu tổng quan. Dùng để đối chiếu khi cài đặt.</p>
    ${errReadme?'<div class="notice">'+escapeHTML(errReadme)+'</div>':''}
-   <div class="radar-translation-box"><div class="panelhead"><h3>🇻🇳 Đọc toàn bộ README bằng tiếng Việt</h3><span class="tag">Dịch tài liệu, không phải phân tích</span></div>
-    <p class="sub">Dịch nguyên nội dung README theo từng phần. Giữ nguyên lệnh, tên file và đoạn mã. Ưu tiên Translator API có sẵn trên trình duyệt; iPhone có thể dùng GroqCloud qua Worker cũ (tiêu tốn hạn mức API). Không gửi README lên dịch vụ nào trước khi bạn bật hoặc bấm dịch.</p>
+   <div class="radar-translation-box"><div class="panelhead"><h3>🇻🇳 Đọc README tiếng Việt (giữ nguyên bố cục)</h3><span class="tag">Dịch tài liệu, không phải phân tích</span></div>
+    <p class="sub">Dịch nội dung README và trình bày đúng tiêu đề, danh sách, bảng, liên kết, ảnh và đoạn mã. Giữ nguyên lệnh, tên file và cấu trúc kỹ thuật. Ưu tiên Translator API có sẵn trên trình duyệt; iPhone có thể dùng GroqCloud qua Worker cũ (tiêu tốn hạn mức API). Không gửi README lên dịch vụ nào trước khi bạn bật hoặc bấm dịch.</p>
     <div class="filters" style="margin:12px 0"><button type="button" class="btn primary" id="translateReadme">🌐 Dịch README sang tiếng Việt</button><button type="button" class="btn small" id="showOriginalReadme">Xem bản gốc</button></div>
     <label class="sub" style="display:flex;gap:8px;align-items:center;margin-bottom:10px"><input type="checkbox" id="autoTranslateReadme"> Tự dịch khi mở repo (có thể tiêu tốn hạn mức GroqCloud)</label>
     <p class="sub" id="readmeTranslationStatus" role="status">Chưa dịch. README gốc luôn có thể mở xem.</p>
@@ -856,7 +859,7 @@ async function loadRadarSkill(){
  return radarSkillPromise;
 }
 // V3.7 README full-coverage reading and document translation. Source text is untrusted data.
-const RADAR_TRANSLATION_VERSION='vi-readme-v3.7';
+const RADAR_TRANSLATION_VERSION='vi-readme-v3.7'; // V3.7.1 renderer reuses translation cache; no repeated API calls.
 function readmeChunks(markdown,maxChars=7300){
  const text=String(markdown||'').replace(/\r\n/g,'\n');if(!text.trim())return [];
  const lines=text.split('\n');let chunks=[],part='',inFence=false;
@@ -879,6 +882,94 @@ async function radarGroqJson(url,token,model,prompt){
 function safeDocumentMarkdown(txt){ // Plain text, never render source HTML/scripts.
  return String(txt||'');
 }
+// V3.7.1: Render translated technical Markdown as safe structured HTML.
+// No untrusted HTML execution, event attributes or javascript:/data: links.
+function radarMarkdownPrepare(raw){
+ let t=String(raw||'').replace(/\r\n?/g,'\n');
+ // Translation often leaves GitHub README HTML badges/anchors in the output.
+ // Convert safe links to Markdown, and badges to alt text; never execute raw HTML.
+ t=t.replace(/<a\b[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi,(_all,url,body)=>{
+  const href=radarSafeUrl(url);const label=radarHtmlText(body).trim()||href;
+  return href?'['+label.replace(/[\[\]]/g,'')+']('+href+')':label;
+ });
+ t=t.replace(/<img\b[^>]*>/gi,tag=>{
+  const alt=(tag.match(/\balt\s*=\s*["']([^"']*)["']/i)||[])[1]||'';
+  const src=(tag.match(/\bsrc\s*=\s*["']([^"']*)["']/i)||[])[1]||'';
+  const safe=radarSafeUrl(src);return safe?'!['+radarHtmlText(alt).replace(/[\[\]]/g,'')+']('+safe+')':radarHtmlText(alt);
+ });
+ // HTML structure tags in README may be translated as text by LLM.
+ t=t.replace(/<br\s*\/?\s*>/gi,'\n').replace(/<\/\s*(?:div|p|table|tr|h[1-6])\s*>/gi,'\n\n');
+ t=t.replace(/<\/?(?:div|p|span|center|picture|source|table|tbody|thead|tr|td|th|details|summary|sup|sub|strong|em|h[1-6])\b[^>]*>/gi,'');
+ return t;
+}
+function radarHtmlText(text){
+ // Decode common entities without setting untrusted content as DOM HTML.
+ const entities={amp:'&',lt:'<',gt:'>',quot:'\"',apos:"'",nbsp:' '};
+ return String(text||'').replace(/<[^>]*>/g,'').replace(/&(#x[0-9a-f]+|#[0-9]+|amp|lt|gt|quot|apos|nbsp);/gi,(_m,k)=>{
+  if(k[0]==='#'){const n=k[1]?.toLowerCase()==='x'?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return Number.isInteger(n)&&n>=32&&n<=1114111?String.fromCodePoint(n):''}
+  return entities[k.toLowerCase()]||_m;
+ });
+}
+function radarSafeUrl(value){
+ try{const u=new URL(String(value||'').trim(),location.href);return /^https?:$/.test(u.protocol)?u.href:''}catch{return ''}
+}
+function radarMdInline(raw){
+ let t=String(raw||''),saved=[];
+ const hold=html=>{const key='\uE100'+saved.length+'\uE101';saved.push(html);return key};
+ // Protect inline code before other syntax is parsed.
+ t=t.replace(/(`+)([^\n]*?)\1/g,(_m,_q,code)=>hold('<code class="radar-md-inline-code">'+escapeHTML(code)+'</code>'));
+ t=t.replace(/!\[([^\]]*)\]\((https?:\/\/[^\s)]+)(?:\s+"[^"]*")?\)/gi,(_m,alt,url)=>{const href=radarSafeUrl(url);return href?hold('<img loading="lazy" referrerpolicy="no-referrer" src="'+escapeHTML(href)+'" alt="'+escapeHTML(alt)+'">'):escapeHTML(alt)});
+ t=t.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)(?:\s+"[^"]*")?\)/gi,(_m,label,url)=>{const href=radarSafeUrl(url);return href?hold('<a href="'+escapeHTML(href)+'" rel="noopener noreferrer" target="_blank">'+escapeHTML(label)+'</a>'):escapeHTML(label)});
+ t=escapeHTML(t);
+ t=t.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/__(.+?)__/g,'<strong>$1</strong>').replace(/(^|[^\w])\*([^*\n]+)\*/g,'$1<em>$2</em>');
+ t=t.replace(/~~(.+?)~~/g,'<del>$1</del>');
+ return t.replace(/\uE100(\d+)\uE101/g,(_m,n)=>saved[+n]||'');
+}
+function radarMdTableCells(line){
+ let text=String(line||'').trim().replace(/^\|/,'').replace(/\|$/,'');return text.split(/(?<!\\)\|/).map(s=>s.trim());
+}
+function radarRenderMarkdown(raw){
+ // DOM is assembled from HTML-escaped text and allowlisted tags only.
+ const lines=radarMarkdownPrepare(raw).split('\n');let html=[],para=[],listType='',inFence=false,code=[],language='',inQuote=false;
+ function paragraph(){if(!para.length)return;let text=para.join(' ').trim();para=[];if(!text)return;
+  if(/^!\[[^\]]*\]\(https?:\/\//i.test(text))html.push('<div class="radar-md-image">'+radarMdInline(text)+'</div>');
+  else html.push('<p>'+radarMdInline(text)+'</p>');
+ }
+ function closeList(){if(listType){html.push('</'+listType+'>');listType=''}}
+ function codeBlock(){html.push('<div class="radar-md-code"><div class="radar-md-code-head"><span>'+escapeHTML(language||'Code / Terminal')+'</span><button type="button" class="radar-md-copy">Sao chép</button></div><pre><code>'+escapeHTML(code.join('\n'))+'</code></pre></div>');code=[];language=''}
+ for(let i=0;i<lines.length;i++){
+  const line=lines[i],trim=line.trim();const fence=trim.match(/^(`{3,}|~{3,})([^\s]*)/);
+  if(fence){paragraph();closeList();if(inFence){codeBlock();inFence=false}else{inFence=true;code=[];language=fence[2]||''}continue}
+  if(inFence){code.push(line);continue}
+  if(!trim){paragraph();closeList();continue}
+  const h=trim.match(/^(#{1,6})\s+(.+)$/);
+  if(h){paragraph();closeList();const n=Math.min(h[1].length,5);html.push('<h'+n+'>'+radarMdInline(h[2].replace(/\s+#+\s*$/,''))+'</h'+n+'>');continue}
+  if(/^([-*_]\s*){3,}$/.test(trim)){paragraph();closeList();html.push('<hr>');continue}
+  // Pipe tables (including the separator row) preserve columns and horizontal scroll.
+  if(trim.includes('|')&&i+1<lines.length&&/^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(lines[i+1])){
+   paragraph();closeList();const heads=radarMdTableCells(trim);i++;
+   let table='<div class="radar-md-table-wrap"><table><thead><tr>'+heads.map(c=>'<th>'+radarMdInline(c)+'</th>').join('')+'</tr></thead><tbody>';
+   while(i+1<lines.length&&lines[i+1].includes('|')&&lines[i+1].trim()){
+    let cells=radarMdTableCells(lines[++i]);table+='<tr>'+heads.map((_,n)=>'<td>'+radarMdInline(cells[n]||'')+'</td>').join('')+'</tr>';
+   }html.push(table+'</tbody></table></div>');continue;
+  }
+  const li=line.match(/^\s{0,6}(?:([-+*])\s+|(\d+)\.\s+)(.+)$/);
+  if(li){paragraph();const type=li[2]?'ol':'ul';if(listType!==type){closeList();html.push('<'+type+'>');listType=type}html.push('<li>'+radarMdInline(li[3])+'</li>');continue}
+  if(/^\s*>\s?/.test(line)){paragraph();closeList();html.push('<blockquote>'+radarMdInline(trim.replace(/^>\s?/,''))+'</blockquote>');continue}
+  // Indented shell snippets only after a blank line. Keep whitespace.
+  if(/^ {4,}\S/.test(line)&&!para.length){paragraph();closeList();let snippet=[line.slice(4)];while(i+1<lines.length&&/^ {4,}/.test(lines[i+1]))snippet.push(lines[++i].slice(4));language='Code';code=snippet;codeBlock();continue}
+  closeList();para.push(trim);
+ }
+ paragraph();closeList();if(inFence)codeBlock();return html.join('\n');
+}
+function radarMountTranslatedReadme(output,text){
+ output.innerHTML=radarRenderMarkdown(text);
+ output.onclick=async event=>{const button=event.target.closest?.('.radar-md-copy');if(!button||!output.contains(button))return;
+  const code=button.closest('.radar-md-code')?.querySelector('code')?.textContent||'';
+  try{await navigator.clipboard.writeText(code);button.textContent='Đã sao chép ✓';setTimeout(()=>{if(button.isConnected)button.textContent='Sao chép'},1700)}catch{button.textContent='Không sao chép được'};
+ };
+}
+
 function translationCacheKey(repo,readme){let h=2166136261;for(let i=0;i<readme.length;i++)h=Math.imul(h^readme.charCodeAt(i),16777619);return 'radar_translation_v37:'+repo.full_name+':'+(h>>>0).toString(36)}
 function translationCacheRead(key){try{const v=JSON.parse(localStorage.getItem(key)||'null');return v?.version===RADAR_TRANSLATION_VERSION&&typeof v.text==='string'?v.text:null}catch{return null}}
 function translationCacheWrite(key,text){try{localStorage.setItem(key,JSON.stringify({version:RADAR_TRANSLATION_VERSION,text}))}catch{ /* quota may be unavailable; runtime still works */ }}
@@ -913,7 +1004,7 @@ function setupReadmeTranslation(repo,readme,request){
  const btn=$('translateReadme'),output=$('translatedReadme'),status=$('readmeTranslationStatus'),auto=$('autoTranslateReadme');
  if(!btn||!output||!status||!auto)return;
  const key=translationCacheKey(repo,readme),cached=translationCacheRead(key);
- function show(text){output.classList.remove('hidden');output.textContent=text;status.textContent='Đã dịch README • '+readme.length.toLocaleString('vi-VN')+' ký tự nguồn • giữ nguyên các khối code.';}
+ function show(text){output.classList.remove('hidden');radarMountTranslatedReadme(output,text);status.textContent='Đã dịch README • hiển thị tiêu đề, bảng, liên kết và mã lệnh • '+readme.length.toLocaleString('vi-VN')+' ký tự nguồn.';}
  if(cached)show(cached);
  const run=async()=>{
   if(!readme.trim()){status.textContent='README không có nội dung để dịch.';return}
